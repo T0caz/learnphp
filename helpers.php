@@ -30,3 +30,19 @@ function auth() {
     }
     return false;
 }
+function e($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+function csrf_token(): string {
+    return $_SESSION['csrf_token'] ??= bin2hex(random_bytes(32));
+}
+
+function verify_csrf(): bool {
+    if (!hash_equals(csrf_token(), (string) ($_POST['_token'] ?? ''))) {
+        http_response_code(419);
+        echo 'Your session has expired. Reload the form and try again.';
+        return false;
+    }
+    return true;
+}

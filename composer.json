@@ -1,0 +1,15 @@
+{
+    "name": "t0caz/learnphp",
+    "description": "A small PHP blog with article and user management.",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-    <div class="container">
+<div class="container">
       <header class="border-bottom lh-1 py-3">
         <div class="row flex-nowrap justify-content-between align-items-center">
           <div class="col-4 pt-1">
@@ -51,6 +51,7 @@
           <a class="nav-item nav-link link-body-emphasis" href="#">Technology</a>
           <a class="nav-item nav-link link-body-emphasis" href="/forms">Forms</a>
           <a class="nav-item nav-link link-body-emphasis" href="/admin/articles">Articles</a>
+          <?php if (auth()): ?><a class="nav-item nav-link link-body-emphasis" href="/admin/users">Users</a><?php endif ?>
           <a class="nav-item nav-link link-body-emphasis" href="#">Business</a>
           <a class="nav-item nav-link link-body-emphasis" href="#">Politics</a>
           <a class="nav-item nav-link link-body-emphasis" href="#">Opinion</a>
